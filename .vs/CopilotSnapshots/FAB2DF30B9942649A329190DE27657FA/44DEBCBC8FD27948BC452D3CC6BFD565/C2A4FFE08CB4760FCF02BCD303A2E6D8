@@ -1,0 +1,210 @@
+﻿using System;
+using System.Collections.ObjectModel;
+using System.Linq;
+using System.Windows;
+using System.Windows.Controls;
+
+namespace KR1
+{
+    public partial class OrdersPage : Page
+    {
+        private Orders _editing;
+        private ObservableCollection<OrderProducts> _lines;
+
+        public OrdersPage()
+        {
+            InitializeComponent();
+            LoadLists();
+            RefreshOrders();
+            New_Click(null, null);
+        }
+
+        public Users CurrentUser => Application.Current.Properties["CurrentUser"] as Users;
+
+        private void LoadLists()
+        {
+            var context = YakovlevShoesEntities.GetContext();
+            PositionBox.ItemsSource = context.ProductItems.ToList();
+
+            var role = CurrentUser?.Roles?.RoleName;
+            if (role == "Менеджер" || role == "Администратор")
+                ClientBox.ItemsSource = context.Users.ToList();
+            else
+                ClientBox.ItemsSource = new[] { CurrentUser };
+        }
+
+        private void RefreshOrders()
+        {
+            var context = YakovlevShoesEntities.GetContext();
+            var orders = context.Orders.ToList();
+
+            var role = CurrentUser?.Roles?.RoleName;
+            if (role == "Авторизованный пользователь")
+                orders = orders.Where(o => o.ClientID == CurrentUser.UserID).ToList();
+
+            OrdersList.ItemsSource = orders;
+        }
+
+        private void OrdersList_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (OrdersList.SelectedItem is Orders order)
+                StartEdit(order);
+        }
+
+        private void New_Click(object sender, RoutedEventArgs e)
+        {
+            if (CurrentUser == null) { MessageBox.Show("Требуется авторизация"); return; }
+
+            var order = new Orders { OrderDate = DateTime.Now.ToString("dd.MM.yyyy") };
+            StartEdit(order);
+        }
+
+        private void StartEdit(Orders order)
+        {
+            _editing = order;
+            _lines = new ObservableCollection<OrderProducts>(_editing.OrderProducts);
+            LinesGrid.ItemsSource = _lines;
+          
+            bool isNew = order.OrderID == 0;
+            var role = CurrentUser?.Roles?.RoleName;
+
+            bool canEdit = isNew || role == "Администратор";
+
+            ModeTitle.Text = isNew ? "Новый заказ" : $"Заказ №{order.OrderID}";
+
+            DateBox.SelectedDate = DateTime.TryParse(order.OrderDate, out var d) ? d : (DateTime?)null;
+            DateBox.IsEnabled = canEdit;
+            if (role == "Авторизованный пользователь")
+            {
+                ClientBox.SelectedIndex = 0;
+                ClientBox.IsEnabled = false;
+            }
+            else
+            {
+                ClientBox.SelectedValue = _editing.ClientID;
+                ClientBox.IsEnabled = canEdit;
+            }
+            PositionBox.IsEnabled = canEdit;
+            AddBtn.IsEnabled = canEdit;
+            RemoveBtn.IsEnabled = canEdit;
+            LinesGrid.IsReadOnly = !canEdit;
+            SaveBtn.Visibility = canEdit ? Visibility.Visible : Visibility.Collapsed;
+
+            RefreshTotal();
+        }
+
+        private void Cancel_Click(object sender, RoutedEventArgs e) => ClearForm();
+
+        private void ClearForm()
+        {
+            _editing = null;
+            _lines = null;
+            OrdersList.SelectedItem = null;
+            ModeTitle.Text = "";
+            DateBox.SelectedDate = null;
+            ClientBox.SelectedItem = null;
+            LinesGrid.ItemsSource = null;
+            TotalText.Text = "";
+        }
+        private void AddLine_Click(object sender, RoutedEventArgs e)
+        {
+            if (_editing == null) return;
+
+            var pos = PositionBox.SelectedItem as ProductItems;
+            if (pos == null) return;
+
+            var existing = _lines.FirstOrDefault(l => l.PositionID == pos.PositionID);
+            if (existing != null)
+            {
+                existing.Quantity++;
+                RefreshTotal();
+                LinesGrid.Items.Refresh();
+                return;
+            }
+
+            _lines.Add(new OrderProducts
+            {
+                PositionID = pos.PositionID,
+                ProductItems = pos,
+                Quantity = 1
+            });
+            RefreshTotal();
+        }
+
+        private void RemoveLine_Click(object sender, RoutedEventArgs e)
+        {
+            if (LinesGrid.SelectedItem is OrderProducts line)
+            {
+                _lines.Remove(line);
+                RefreshTotal();
+            }
+        }
+
+        private void LinesGrid_CellEditEnding(object sender, DataGridCellEditEndingEventArgs e)
+            => Dispatcher.BeginInvoke(new Action(RefreshTotal));
+
+        private void RefreshTotal()
+        {
+            if (_lines == null) return;
+            decimal sum = _lines.Sum(l =>
+                l.Quantity * (l.ProductItems?.Products?.ProductCost ?? 0));
+            TotalText.Text = $"Итого: {sum:N2} ₽";
+        }
+
+        private void Save_Click(object sender, RoutedEventArgs e)
+        {
+            if (_editing == null) return;
+            LinesGrid.CommitEdit(DataGridEditingUnit.Row, true);
+
+            if (ClientBox.SelectedValue == null) { MessageBox.Show("Выберите клиента"); return; }
+            if (_lines.Count == 0) { MessageBox.Show("Добавьте позиции"); return; }
+
+            _editing.OrderDate = DateBox.SelectedDate?.ToString("dd.MM.yyyy")
+                                 ?? DateTime.Now.ToString("dd.MM.yyyy");
+            _editing.ClientID = (int)ClientBox.SelectedValue;
+
+            // Синхронизация строк (удаленные)
+            foreach (var l in _editing.OrderProducts.Where(l => !_lines.Contains(l)).ToList())
+                _editing.OrderProducts.Remove(l);
+
+            // Синхронизация строк (новые)
+            foreach (var l in _lines.Where(l => !_editing.OrderProducts.Contains(l)))
+                _editing.OrderProducts.Add(l);
+
+            var context = YakovlevShoesEntities.GetContext();
+            if (_editing.OrderID == 0)
+            {
+                context.Orders.Add(_editing);
+            }
+
+            try
+            {
+                context.SaveChanges();
+                MessageBox.Show("Сохранено");
+                RefreshOrders();
+                ClearForm();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Ошибка: " + (ex.InnerException?.InnerException?.Message ?? ex.Message));
+            }
+        }
+        private void Delete_Click(object sender, RoutedEventArgs e)
+        {
+            var role = CurrentUser?.Roles?.RoleName;
+            if (role != "Менеджер" && role != "Администратор")
+            { MessageBox.Show("Нет прав"); return; }
+
+            var order = OrdersList.SelectedItem as Orders;
+            if (order == null) return;
+            if (MessageBox.Show("Удалить заказ?", "Подтверждение",
+                    MessageBoxButton.YesNo) != MessageBoxResult.Yes) return;
+
+            var context = YakovlevShoesEntities.GetContext();
+            context.Orders.Remove(order);
+            context.SaveChanges();
+            RefreshOrders();
+            ClearForm();
+        }
+    }
+}

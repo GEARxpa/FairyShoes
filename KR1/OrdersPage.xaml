@@ -1,0 +1,120 @@
+﻿<Page x:Class="KR1.OrdersPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Заказы" Background="#D2F6E7">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="350" MinWidth="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid Grid.Column="0" Margin="5">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Button Grid.Row="0" Content="Новый заказ"
+                    Click="New_Click" Height="30" Margin="0,0,0,5"/>
+
+            <ListView Grid.Row="1" Name="OrdersList"
+                      SelectionChanged="OrdersList_SelectionChanged">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Margin="3">
+                            <TextBlock Text="{Binding OrderDate, StringFormat='Дата: {0}'}"/>
+                            <TextBlock Text="{Binding Users.FullName, StringFormat='Клиент: {0}'}"/>
+                            <TextBlock Text="{Binding Total, StringFormat='Сумма: {0:N2} ₽'}"
+                                       FontWeight="Bold"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+            <Button Grid.Row="2" Name="DeleteBtn" Content="Удалить заказ"
+                    Click="Delete_Click" Height="30" Margin="0,5,0,0"/>
+        </Grid>
+
+        <Grid Grid.Column="1" Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <!-- Заголовок -->
+                <RowDefinition Height="Auto"/>
+                <!-- Дата -->
+                <RowDefinition Height="Auto"/>
+                <!-- Клиент -->
+                <RowDefinition Height="Auto"/>
+                <!-- Позиции -->
+                <RowDefinition Height="*"/>
+                <!-- DataGrid -->
+                <RowDefinition Height="Auto"/>
+                <!-- Итого -->
+                <RowDefinition Height="Auto"/>
+                <!-- Кнопки -->
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0" Name="ModeTitle"
+                       FontSize="20" FontWeight="Bold" Margin="0,0,0,10"/>
+
+            <StackPanel Grid.Row="1">
+                <TextBlock Text="Дата"/>
+                <DatePicker Name="DateBox" HorizontalAlignment="Stretch"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="2">
+                <TextBlock Text="Клиент" Margin="0,10,0,0"/>
+                <ComboBox SelectedValuePath="UserID" Name="ClientBox" DisplayMemberPath="FullName"
+                          HorizontalAlignment="Stretch"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="3" Name="AddPositionPanel">
+                <TextBlock Text="Позиции" Margin="0,15,0,5"/>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <ComboBox Grid.Column="0" Name="PositionBox" HorizontalAlignment="Stretch">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock>
+                                    <Run Text="{Binding Products.ProductName, Mode=OneWay}"/>
+                                    <Run Text=" — "/>
+                                    <Run Text="{Binding Sizes.SizeName, Mode=OneWay}"/>
+                                </TextBlock>
+                            </DataTemplate>
+                        </ComboBox.ItemTemplate>
+                    </ComboBox>
+                    <Button Grid.Column="1" Name="AddBtn" Content="+" Click="AddLine_Click" Width="40" Height="40" Margin="5,0,0,0"/>
+                </Grid>
+            </StackPanel>
+
+            <DataGrid Grid.Row="4" Name="LinesGrid"
+                      AutoGenerateColumns="False"
+                      CanUserAddRows="False" CanUserDeleteRows="False"
+                      CellEditEnding="LinesGrid_CellEditEnding"
+                      Margin="0,10">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Товар" IsReadOnly="True" Width="*"
+                                        Binding="{Binding ProductItems.Products.ProductName}"/>
+                    <DataGridTextColumn Header="Размер" IsReadOnly="True" Width="80"
+                                        Binding="{Binding ProductItems.Sizes.SizeName}"/>
+                    <DataGridTextColumn Header="Цена" IsReadOnly="True" Width="100"
+                                        Binding="{Binding ProductItems.Products.DiscountedPrice, StringFormat='{}{0:N2}'}"/>
+                    <DataGridTextColumn Header="Кол-во" Width="80"
+                                        Binding="{Binding Quantity, UpdateSourceTrigger=PropertyChanged}"/>
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <TextBlock Grid.Row="5" Name="TotalText"
+                       FontSize="18" FontWeight="Bold" Margin="0,10"/>
+
+            <StackPanel Grid.Row="6" Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="Удалить позицию" Name="RemoveBtn" FontSize="18" Click="RemoveLine_Click" Width="170" Height="40" Margin="0,0,10,0"/>
+                <Button Content="Сохранить" Name="SaveBtn" FontSize="20" Click="Save_Click" Width="150" Height="40" Margin="0,0,10,0"/>
+                <Button Content="Отмена" Name="CancelBtn" FontSize="20" Click="Cancel_Click" Width="150" Height="40"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Page>

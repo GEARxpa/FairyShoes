@@ -1,0 +1,212 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\kr1\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\kr1\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\kr1\\shoespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\shoespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\kr1\\shoespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\shoespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|c:\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u043E\u0433\u0440\\kr1\\kr1\\productdetailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\productdetailwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\kr1\\productitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\productitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\kr1\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\kr1\\productdetailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\productdetailwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\kr1\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\kr1\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\kr1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\kr1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CB69E04-5222-43CD-91FC-DDD790B5A84A}|KR1\\KR1.csproj|solutionrelative:kr1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductItems.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\ProductItems.cs",
+              "RelativeDocumentMoniker": "KR1\\ProductItems.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\ProductItems.cs",
+              "RelativeToolTip": "KR1\\ProductItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T07:02:35.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\Products.cs",
+              "RelativeDocumentMoniker": "KR1\\Products.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\Products.cs",
+              "RelativeToolTip": "KR1\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T07:02:33.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductDetailWindow.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\ProductDetailWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KR1\\ProductDetailWindow.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\ProductDetailWindow.xaml.cs",
+              "RelativeToolTip": "KR1\\ProductDetailWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:51:38.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductDetailWindow.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\ProductDetailWindow.xaml",
+              "RelativeDocumentMoniker": "KR1\\ProductDetailWindow.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\ProductDetailWindow.xaml",
+              "RelativeToolTip": "KR1\\ProductDetailWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-25T06:39:33.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrdersPage.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\OrdersPage.xaml",
+              "RelativeDocumentMoniker": "KR1\\OrdersPage.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\OrdersPage.xaml",
+              "RelativeToolTip": "KR1\\OrdersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-12T13:15:01.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrdersPage.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\OrdersPage.xaml.cs",
+              "RelativeDocumentMoniker": "KR1\\OrdersPage.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\OrdersPage.xaml.cs",
+              "RelativeToolTip": "KR1\\OrdersPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T16:26:31.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShoesPage.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\ShoesPage.xaml.cs",
+              "RelativeDocumentMoniker": "KR1\\ShoesPage.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\ShoesPage.xaml.cs",
+              "RelativeToolTip": "KR1\\ShoesPage.xaml.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAwwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T18:58:30.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShoesPage.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\ShoesPage.xaml",
+              "RelativeDocumentMoniker": "KR1\\ShoesPage.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\ShoesPage.xaml",
+              "RelativeToolTip": "KR1\\ShoesPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-02T18:53:01.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "KR1\\LoginPage.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\LoginPage.xaml*",
+              "RelativeToolTip": "KR1\\LoginPage.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-02T18:52:50.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "KR1\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\LoginPage.xaml.cs*",
+              "RelativeToolTip": "KR1\\LoginPage.xaml.cs*",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowEkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T18:58:22.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KR1\\MainWindow.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\MainWindow.xaml",
+              "RelativeToolTip": "KR1\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-02T18:25:09.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KR1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0451\u0431\u0430\\\u041F\u0440\u043E\u0433\u0440\\KR1\\KR1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "KR1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T18:25:09.554Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
